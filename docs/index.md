@@ -8,6 +8,7 @@ description: One install. Every AI agent. Safe tools for your real dev work.
 ![agentbelt: one install, every AI coding agent](assets/agentbelt-launch.png)
 
 [![agentbelt MCP on mcprush](https://mcprush.com/badge/agentbelt-mcp/score.svg)](https://mcprush.com/to/agentbelt-mcp?ref=badge)
+<a href="https://serverdex.io/server/io-github-lovark-agentbelt?utm_source=report-badge"><img src="https://serverdex.io/server/io-github-lovark-agentbelt/report-badge.svg" alt="agentbelt — Serverdex Report Card A" height="22"></a>
 
 **One install. Every AI agent. Safe tools for your real dev work.**
 
@@ -136,3 +137,5 @@ Nothing updates by itself.
 
 Apache-2.0 · Built by [LovaRK](https://github.com/LovaRK) ·
 [Report an issue](https://github.com/LovaRK/agentbelt/issues)
+
+<a href="https://serverdex.io/server/io-github-lovark-agentbelt?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="agentbelt — listed on Serverdex" width="123" height="40" loading="lazy"></a>
